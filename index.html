@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="個人履歷表">
+  <title>個人履歷｜姓名</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1d2939;
+      --muted: #667085;
+      --accent: #286c67;
+      --line: #e4e7ec;
+      --paper: #fff;
+      --wash: #f3f6f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page {
+      width: min(940px, calc(100% - 32px));
+      margin: 40px auto;
+      background: var(--paper);
+      box-shadow: 0 12px 40px rgb(16 24 40 / 8%);
+    }
+    header { padding: 48px 56px 36px; border-bottom: 4px solid var(--accent); }
+    .eyebrow { margin: 0 0 8px; color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .12em; }
+    h1 { margin: 0; font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.2; letter-spacing: .04em; }
+    .role { margin: 10px 0 0; color: var(--muted); font-size: 1.15rem; }
+    .contact { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 24px; color: var(--muted); font-size: .92rem; }
+    main { padding: 12px 56px 48px; }
+    section { display: grid; grid-template-columns: 150px 1fr; gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { margin: 2px 0 0; color: var(--accent); font-size: 1rem; letter-spacing: .08em; }
+    p { margin: 0 0 10px; }
+    .muted { color: var(--muted); }
+    .item + .item { margin-top: 22px; }
+    .item-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+    .item-heading strong { font-size: 1.03rem; }
+    .date { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+    ul { margin: 8px 0 0; padding-left: 1.2rem; }
+    li + li { margin-top: 4px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { padding: 4px 11px; border-radius: 999px; background: #eaf3f1; color: #245c57; font-size: .9rem; }
+    footer { padding: 0 56px 30px; color: var(--muted); font-size: .82rem; text-align: right; }
+    @media (max-width: 640px) {
+      .page { width: 100%; margin: 0; }
+      header { padding: 34px 24px 28px; }
+      main { padding: 0 24px 32px; }
+      section { grid-template-columns: 1fr; gap: 10px; padding: 22px 0; }
+      footer { padding: 0 24px 24px; }
+    }
+    @media print {
+      body { background: white; font-size: 11pt; }
+      .page { width: 100%; margin: 0; box-shadow: none; }
+      header { padding: 24px 32px 20px; }
+      main { padding: 0 32px 20px; }
+      section { break-inside: avoid; padding: 16px 0; }
+      footer { padding: 0 32px 16px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <p class="eyebrow">個人履歷 RESUME</p>
+      <h1>姓名</h1>
+      <p class="role">應徵職務／專業領域</p>
+      <div class="contact">
+        <span>電話：09XX-XXX-XXX</span>
+        <span>電子郵件：name@example.com</span>
+        <span>所在地：縣市</span>
+        <span><a href="https://www.linkedin.com/">LinkedIn／作品集</a></span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>個人簡介</h2>
+        <div>
+          <p>用 2–3 句話介紹你的專業背景、核心能力與職涯方向。建議加入可量化的成果，並依照應徵職務調整內容。</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>工作經歷</h2>
+        <div>
+          <div class="item">
+            <div class="item-heading">
+              <strong>職稱｜公司名稱</strong>
+              <span class="date">20XX 年 X 月－至今</span>
+            </div>
+            <p class="muted">部門／產業（可選填）</p>
+            <ul>
+              <li>描述負責的工作與使用的方法，說明你帶來的具體影響。</li>
+              <li>以數據呈現成果，例如提升效率 X%、服務 X 位客戶或完成 X 項專案。</li>
+            </ul>
+          </div>
+          <div class="item">
+            <div class="item-heading">
+              <strong>職稱｜前公司名稱</strong>
+              <span class="date">20XX 年 X 月－20XX 年 X 月</span>
+            </div>
+            <ul>
+              <li>補上相關職責、代表成果與合作對象；沒有工作經驗可刪除此項，改放實習或專案經歷。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>學歷</h2>
+        <div class="item">
+          <div class="item-heading">
+            <strong>學位／科系｜學校名稱</strong>
+            <span class="date">20XX 年－20XX 年</span>
+          </div>
+          <p class="muted">相關課程、專題或學業表現（可選填）</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>專案成果</h2>
+        <div class="item">
+          <div class="item-heading">
+            <strong>專案名稱</strong>
+            <span class="date">20XX 年</span>
+          </div>
+          <p>簡述專案目標、你的角色、使用工具，以及成果或作品連結。</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>技能專長</h2>
+        <div class="tags">
+          <span class="tag">專業技能</span>
+          <span class="tag">工具／軟體</span>
+          <span class="tag">語言能力</span>
+          <span class="tag">溝通協作</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>證照與獎項</h2>
+        <div>
+          <p>證照名稱／頒發機構／取得年份（沒有相關內容可刪除此區塊）</p>
+        </div>
+      </section>
+    </main>
+    <footer>請依個人經歷修改範例文字，並確認聯絡資訊與作品連結正確。</footer>
+  </article>
+</body>
+</html>
